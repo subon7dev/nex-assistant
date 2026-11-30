@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEX</string>
+    <string name="app_tagline">Personal AI Operating Companion</string>
+
+    <!-- Voice session -->
+    <string name="mic_permission_rationale">NEX needs microphone access to listen to your voice. Audio is streamed to Gemini Live only while a voice session is active.</string>
+    <string name="mic_permission_denied">Microphone access is required for voice. You can grant it in system settings.</string>
+    <string name="listen_label">Listening</string>
+    <string name="mic_idle_label">Tap to talk</string>
+    <string name="mic_active_label">Tap to stop</string>
+
+    <!-- Settings -->
+    <string name="api_key_label">Gemini API key</string>
+    <string name="api_key_hint">Paste your Gemini API key</string>
+    <string name="api_key_note">Stored encrypted on this device. Never committed to source control. For production use a secure backend with ephemeral tokens.</string>
+    <string name="save_label">Save</string>
+
+    <!-- Status -->
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+
+    <string name="no_emoji_note"> </string>
+</resources>

@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle-wrapper.jar
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.gradle-kotlin-dsl
+.kotlin/
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+output.json
+
+# Secrets — never commit
+secrets.properties
+*.keystore
+*.jks
+apikey.properties
